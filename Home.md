@@ -29,3 +29,12 @@ A Pandas Series is like a column in a table.
 It is a one-dimensional array holding data of any type.
 Syntax : "pd.series()" 
 
+# Labels:
+Labels are used to identify and access data in Series and DataFrames. They provide a way to refer to rows and columns using meaningful names or indices, instead of just numerical positions.
+"With the 'index' argument, you can name your own labels."
+
+# DataFrames
+Data sets are usually multi-dimensional tables called DataFrames.
+"Series is a column, a DataFrame is whole table"
+
+
