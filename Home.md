@@ -64,3 +64,32 @@ _SYNTAX: pd.read_json()_
 -JSON objects have same format as Python dictionaries.
 -If your JSON code is not in a file, but in a Python Dictionary, you can load it into a DataFrame directly.
 
+### head() : 
+The head() method returns the headers and a specified number of rows, starting from the top.
+SYNTAX: _print(pd.head())_
+### tail() :
+tail() method for viewing the last rows of the DataFrame.
+
+The tail() method returns the headers and a specified number of rows, starting from the bottom.
+
+### info() : 
+The DataFrames object has a method called info(), that gives us more information about the data set.
+
+## Data Cleaning:
+It means fixing bad data in your data set. 
+
+### _Empty cells can  give us a wrong result when you analyze data._
+
+## Remove Rows: 
+One way to deal with empty cells is to remove rows that contain empty cells.
+
+_Syntax: new_data = data.dropna()_
+
+_NOTE_
+By default, the dropna() method returns a new DataFrame, and will not change the original.
+
+If we want to change the original DataFrame, we use ( _inplace = True_ ) argument
+
+_Syntax: df.dropna = inplace = True_
+
+
